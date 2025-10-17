@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis PAI Kelas X - Cabang Iman</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Kuis PAI Kelas X</h1>
+            <h2>Materi: Cabang-Cabang Iman</h2>
+        </header>
+
+        <div id="start-screen" class="card">
+            <p>Selamat datang! Silakan masukkan nama Anda untuk memulai kuis. Kuis ini hanya bisa dikerjakan SATU KALI.</p>
+            <div class="input-group">
+                <label for="student-name">Nama Siswa:</label>
+                <input type="text" id="student-name" required placeholder="Contoh: Budi Santoso">
+            </div>
+            <button id="start-quiz-btn" class="btn primary-btn">Mulai Kuis Sekarang</button>
+        </div>
+
+        <div id="quiz-container" class="hidden">
+            <div class="quiz-header">
+                <span id="question-indicator" class="indicator">1 dari 30</span>
+                <span id="timer" class="indicator timer">Waktu: 00:00</span>
+            </div>
+            
+            <div class="card question-card">
+                <h3 id="question-text"></h3>
+                <div id="options-container" class="options">
+                    </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="prev-btn" class="btn nav-btn" disabled>&#8592; Sebelumnya</button>
+                <button id="next-btn" class="btn nav-btn">Selanjutnya &#8594;</button>
+                <button id="submit-btn" class="btn submit-btn hidden" disabled>Kirim Jawaban</button>
+            </div>
+            
+        </div>
+
+        <div id="result-screen" class="card result-card hidden">
+            <h3>Hasil Kuis Anda</h3>
+            <p id="result-message"></p>
+            <p>Skor Akhir: <span id="final-score"></span> / 30</p>
+            <p>Waktu Pengerjaan: <span id="time-taken"></span></p>
+        </div>
+        
+        <div id="admin-section" class="card admin-card hidden">
+            <h3>Area Guru/Admin</h3>
+            <p>Lihat atau unduh rekap hasil semua siswa yang telah mengerjakan kuis ini di perangkat ini.</p>
+            <button id="download-results-btn" class="btn admin-btn">Download Hasil (.CSV)</button>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
